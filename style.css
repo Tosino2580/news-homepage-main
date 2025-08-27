@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding-inline: 220px;
+    padding-block: 50px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+}
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.ham{
+    display: none;
+}
+main{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+.img1{
+width: 750px;
+height: 250px;
+}
+.text-only{
+    border: 1px solid black;
+    background-color: hsl(240, 100%, 5%);
+    display: flex;
+    flex-direction: column;
+    height: 465px;
+    padding-inline: 30px;
+    
+}
+.text-only h1{
+    color: hsl(35, 77%, 62%);
+    margin-top: 30px;
+}
+.text-only h3{
+    color: white;
+    margin-top: 30px;
+}
+.text-only p{
+    color: hsl(233, 8%, 79%);
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+.image-text{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+
+}
+.image-text h1{
+    font-size: 60px;
+    line-height: 60px;
+}
+.text-button{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.text-button p{
+    font-size: 20px;
+    line-height: 25px;
+    color: hsl(236, 13%, 42%);
+}
+button{
+    width: 160px;
+    padding-block: 18px;
+    background-color: hsl(5, 85%, 63%);
+    border: none;
+    font-weight: bolder;
+    
+}
+footer{
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+.foot{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    
+}
+.foot img{
+    height: 150px;
+}
+.foot-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.foot:last-child{
+    margin-left: 40px;
+}
+.foot-text h1{
+    font-size: 35px;
+    color: hsl(5, 85%, 63%);
+}
+
+.foot-text p{
+    color: hsl(236, 13%, 42%);
+}
+
+@media (width < 500px) {
+    body{
+        padding-inline: 15px;
+    }
+    .ham{
+        display: block;
+    }
+    .img1{
+        width: 100%;
+        height: 200px;
+    }
+    ul{
+        display: none;
+    }
+    main{
+        flex-direction: column;
+    }
+    .image-text{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .text-button p{
+        font-size: 18px;
+    }
+    .image-text h1{
+        font-size: 50px;
+        line-height: 45px;
+    }
+    footer{
+        flex-direction: column;
+    }
+    .foot:last-child{
+        margin-left: 0;
+    }
+}
